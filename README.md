@@ -1,7 +1,8 @@
 <div align="center">
 
 # 🏝️ Dynamic Island for Windows
-![Uploading image.png…]()
+<img width="1400" height="128" alt="ada_kapali" src="https://github.com/user-attachments/assets/69ab0dcb-1d7b-4c9f-80b5-38743dd275d6" />
+
 
 **Windows için hafif, oyun odaklı Dynamic Island**
 Müzik, bildirimler, RGB halka, Minecraft AFK, iPhone'dan uzaktan kontrol — hepsi ekranın üstündeki küçük bir adada.
