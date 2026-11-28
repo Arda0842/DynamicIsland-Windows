@@ -1,6 +1,7 @@
 <div align="center">
 
 # 🏝️ Dynamic Island for Windows
+![Uploading image.png…]()
 
 **Windows için hafif, oyun odaklı Dynamic Island**
 Müzik, bildirimler, RGB halka, Minecraft AFK, iPhone'dan uzaktan kontrol — hepsi ekranın üstündeki küçük bir adada.
